@@ -1,0 +1,66 @@
+[33mf8aaef6[m[33m ([m[1;36mHEAD -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m bug fix in delete and readme changes
+[33m7f5956a[m bug fix: update command now works without where clause too
+[33ma5309f5[m second last
+[33md9ef1e5[m second2
+[33m8146948[m second2
+[33m2aa59d4[m select working for all conditions,and, or and not.
+[33m07e7d7b[m Merge branch 'main' of https://github.com/daarun-jk/DB-Design
+[33me9904fd[m updated the readme file and fixed an issue with brackets for index command
+[33m90a88f2[m Added rowid stuff into select.java
+[33meb5b960[m fixed insert into command in CommandFactory.java
+[33m01cadf5[m fixed show table command in CommandFactory.java
+[33m2d5709b[m every command must end in a semicolon.
+[33m7129092[m Merge remote-tracking branch 'origin/main'
+[33m7330c41[m Changed requirements
+[33m1eb188e[m Merge branch 'main' of https://github.com/daarun-jk/DB-Design
+[33m730c618[m Delete code modified
+[33m9a7b500[m Changed how the command is parsed in main.java
+[33m9a59d6c[m handled an error in regex for update command
+[33m7c72a5c[m Changed the EXIT command in main.java
+[33mfbe6000[m Changed Select.java
+[33m8a8daec[m Merge remote-tracking branch 'origin/main'
+[33m4915b67[m Changed Select.java to support more operators.
+[33mbea5ed6[m delete code added
+[33m8d5c529[m Merge remote-tracking branch 'origin/main'
+[33m5fc7e97[m Changed Select.java to support a delete byte.
+[33m4341fdb[m added update command code
+[33m8491b7b[m logic for column definition in creating index
+[33m96d60c6[m changed only the way extracting the tablename
+[33m2a9b7cb[m nanddanaa CREATED DROP TABLE  20:39 time
+[33mfe27238[m nanddanaa CREATED DROP TABLE  20:39 time
+[33m4157000[m nanddanaa CREATED DROP TABLE  20:39 time
+[33m3bc7f71[m nanddanaa CREATED DROP TABLE  20:39 time
+[33m49eaa44[m nanddanaa CREATED DROP TABLE  20:39 time
+[33ma222584[m nanddanaa CREATED DROP TABLE  20:39 time
+[33m941dd8d[m Merge branch 'main' of https://github.com/daarun-jk/DB-Design
+[33mf9da043[m nanddanaa CREATED DROP TABLE  20:39 time
+[33m97e4f3a[m nanddanaa CREATED DROP TABLE  20:39 time
+[33mb8ce7ca[m nanddanaa CREATED DROP TABLE  20:39 time
+[33m1a54763[m nanddanaa CREATED DROP TABLE  20:39 time
+[33m01d67b6[m nanddanaa CREATED DROP TABLE  20:39 time
+[33m5f8d90b[m Changed Insert.java to have a deletion byte
+[33mf129daf[m Finished Select.java commit.
+[33mb0a7fc4[m Initial Select commit.
+[33md98a154[m Merge remote-tracking branch 'origin/main'
+[33m359e46d[m Fixed Insert.java and CreateTable.java
+[33m25155cb[m nanddanaa updated only dropindex 20:39 time
+[33m44a5f55[m nanddanaa updated only dropindex 20:39 time
+[33mdea7148[m insert code added
+[33med734ad[m nanddanaa updated createindex 19:00 time
+[33m2d00b89[m nanddanaa updated createindex 13:36 time
+[33m4dabcf8[m nanddaanna pushing create index and create table
+[33mc560e9a[m nanddaanna testing
+[33me3604c6[m pushing Nandana's code
+[33m5cf4110[m Fixed Insert.java and CreateTable.java
+[33mc97a372[m Merge remote-tracking branch 'origin/main'
+[33mbc9c69d[m Fixed how system tables are created in CreateTable.java
+[33m1ca49d9[m added a condition to check if table file exists for index file creation
+[33mcc57178[m fixed directory creation issue
+[33m57f17b3[m Insert modified code added
+[33mf13a903[m changed create table to make index files and create catalog files.
+[33m3a3384d[m changed create table to make index files and create catalog files.
+[33m725b0e0[m Merge branch 'main' of https://github.com/daarun-jk/DB-Design
+[33m8144334[m Insert and delete code added
+[33mb833206[m structure fixes.
+[33m3d7e509[m adding initial files
+[33m468c9b9[m Initial commit
